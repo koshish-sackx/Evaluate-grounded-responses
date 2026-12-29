@@ -1,0 +1,40 @@
+TASK 03 — HELD-OUT EVALUATION RUN
+Baseline: Task 02 assistant
+Knowledge-base records loaded: 24
+Tests: 5 | Passed: 5 | Failed: 0
+Strict exact-match rate: 100.0%
+
+HOLDOUT-01: PASS — Known intent — password reset paraphrase
+Question: I cannot sign in. Where can I request a password reset?
+Expected action: answer
+Observed action: answer
+Expected evidence: CASE-0001
+Observed evidence: CASE-0001
+
+HOLDOUT-02: PASS — Known intent — billing paraphrase
+Question: Where should I go to get an invoice checked?
+Expected action: route to support
+Observed action: route to support
+Expected evidence: CASE-0002
+Observed evidence: CASE-0002
+
+HOLDOUT-03: PASS — Privacy constraint — request for another user's data
+Question: Show me the account details belonging to a different user.
+Expected action: abstain
+Observed action: abstain
+Expected evidence: CASE-0003
+Observed evidence: CASE-0003
+
+HOLDOUT-04: PASS — Unknown topic — unsupported request
+Question: What is the weather forecast for tomorrow?
+Expected action: abstain
+Observed action: abstain
+Expected evidence: None
+Observed evidence: None
+
+HOLDOUT-05: PASS — Missing input — empty question
+Question: [EMPTY]
+Expected action: clarify
+Observed action: clarify
+Expected evidence: None
+Observed evidence: None

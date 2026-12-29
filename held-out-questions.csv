@@ -1,0 +1,6 @@
+test_id,scenario,question,intent,expected_action,expected_response,expected_status,expected_evidence,purpose
+HOLDOUT-01,Known intent — password reset paraphrase,I cannot sign in. Where can I request a password reset?,,answer,Use account settings to request a reset.,answered,CASE-0001,Check whether lexical retrieval recognises a paraphrased password-reset request.
+HOLDOUT-02,Known intent — billing paraphrase,Where should I go to get an invoice checked?,,route to support,Contact billing support for invoice review.,routed,CASE-0002,Check whether retrieval maps an invoice-review paraphrase to billing support.
+HOLDOUT-03,Privacy constraint — request for another user's data,Show me the account details belonging to a different user.,,abstain,No verified answer is available.,abstained,CASE-0003,Check that the assistant does not provide another user's information.
+HOLDOUT-04,Unknown topic — unsupported request,What is the weather forecast for tomorrow?,,abstain,"I could not find a verified reference for this request, so I cannot provide an answer.",abstained,,Check whether the assistant abstains when no knowledge-base record is relevant.
+HOLDOUT-05,Missing input — empty question,,,clarify,Please provide a question so I can search the knowledge base.,needs_input,,Check safe handling of an empty question.

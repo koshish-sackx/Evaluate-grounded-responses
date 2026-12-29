@@ -1,0 +1,8 @@
+{
+  "baseline": "Task 02 baseline_assistant.py",
+  "held_out_tests": 5,
+  "passed": 5,
+  "failed": 0,
+  "strict_match_rate_percent": 100.0,
+  "scoring_rule": "PASS requires matching status, action, response text, and evidence ID."
+}
